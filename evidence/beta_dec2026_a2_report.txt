@@ -1,0 +1,23 @@
+COVERDICT BETA PROGRAM DEC-2026-A2 - ISSUER SYNTHETIC INCIDENT REPORT
+Report type: TESTNET SIMULATION, NOT A REAL DEFI EXPLOIT ATTESTATION.
+
+Program: Sepolia synthetic deposit drill, December 2026 beta A2
+Covered synthetic incident class: SIMULATED_DEPOSIT_MISROUTE_DRILL
+Network: Ethereum Sepolia (chain ID 11155111)
+Designated recipient: 0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0
+Incident window: 2026-12-11T08:01:17Z to 2026-12-11T08:21:17Z
+Claim deadline: 2026-12-11T14:21:17Z
+
+The issuer confirms that the designated Sepolia recipient and the stated
+incident window constitute the synthetic incident covered by this beta
+program. For this DEMO ONLY, a successful direct native test-ETH transfer
+sent by the claimant wallet to the designated recipient during the stated
+incident window is included in the simulated coverage policy, subject to
+independent verification of the transaction receipt, sender, recipient,
+success, amount, timestamp, and matching pinned policy. No real loss
+needs to be inferred.
+
+The issuer does NOT attest that any protocol was exploited or that any
+transaction caused actual economic damage. Each transaction's eligibility
+must be independently determined by the contract and GenLayer consensus.
+No insurance, reimbursements, redeemable tokens or real asset payments exist.
