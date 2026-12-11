@@ -1,0 +1,19 @@
+COVERDICT BETA PROGRAM DEC-2026-A - SYNTHETIC SEPOLIA TEST ONLY
+This is not insurance and does not prove a real exploit or financial loss.
+
+Program: Sepolia synthetic deposit drill, December 2026 beta A
+Network: Ethereum Sepolia (chain ID 11155111)
+Recipient: 0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0
+Incident start: 2026-12-11T07:38:32Z (inclusive)
+Incident end: 2026-12-11T07:58:32Z (inclusive)
+Claim deadline: 2026-12-11T13:58:32Z (exclusive)
+Award: 100 nonredeemable demo credits per approved claim; maximum 3 claims.
+
+ELIGIBLE only if a successful nonzero native Sepolia test-ETH transfer
+was sent directly by the claimant wallet to the exact recipient within
+the incident window, and a later immutable issuer report explicitly
+confirms this synthetic incident class and coverage for that recipient.
+
+INELIGIBLE if verified receipt or pinned report affirmatively excludes
+this transaction. UNVERIFIABLE if evidence is missing or contradictory.
+No real financial assets, monetary payouts or compensation are offered.
