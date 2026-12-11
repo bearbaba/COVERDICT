@@ -1,0 +1,349 @@
+[
+ {
+  "label": "program A create_program (issuer)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "create_program",
+  "args": [
+   "Sepolia synthetic deposit drill, December 2026 beta A",
+   "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+   "1796976077",
+   "1796977277",
+   "1796998877",
+   "https://raw.githubusercontent.com/bearbaba/COVERDICT/18da31c00200173b0cf1055f8f75ab1fdd373f55/eviden",
+   "a9d6967de61d6a258d243b2373c2402e614a0573bc44c01b288b2986fdbc6352",
+   "100",
+   "3",
+   "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "expect": "success",
+  "sent_at": "2026-12-11T07:21:35.742498+00:00",
+  "tx": "0xd1c9ede04949678309a8c6118f7358c196f079dfe0722bc4038f830e87a54826",
+  "outcome": "error",
+  "error": "Transaction 0xd1c9ede04949678309a8c6118f7358c196f079dfe0722bc4038f830e87a54826 did not reach 'decided' after 60 attempts (polling every 5000ms for a total of 300.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0xd1c9ede04949678309a8c6118f7358c196f079dfe0722bc4038f830e87a54826\",\n  \"from_address\": \"0x5ca2",
+  "recorded_at": "2026-12-11T07:27:12.797269+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "program A2 created (pending tx landed)",
+  "program_id": 2,
+  "recorded_at": "2026-12-11T07:29:42.833772+00:00"
+ },
+ {
+  "label": "program A2 attach_report (issuer)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "attach_report",
+  "args": [
+   "2",
+   "https://raw.githubusercontent.com/bearbaba/COVERDICT/18da31c00200173b0cf1055f8f75ab1fdd373f55/eviden",
+   "de07efbc04e5e3144dff95cd3d34273d2c3bc7f9c209a7b9591ed669b0986eb0"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "expect": "success",
+  "sent_at": "2026-12-11T08:21:37.844941+00:00",
+  "tx": "0x0e959eca9469b0f13cba97f0d4e0bff8a63f3b2759f9c85ab67bd13f39ef3d52",
+  "receipt_excerpt": "{\"hash\": \"0x0e959eca9469b0f13cba97f0d4e0bff8a63f3b2759f9c85ab67bd13f39ef3d52\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"attach_report\\\",\\\"args\\\":[2,\\\"https://raw.githubusercontent.com/bearbaba/COVERDICT/18da31c00200173b0cf1055f8f75ab1fdd373f55/evidence/beta_dec2026_a2_report.txt\\\",\\\"de07efbc04e5e3144dff95cd3d34273d2c3bc7f9c209a7b9591ed669b0986eb0\\\"]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796980900, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contrib",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T08:21:48.174585+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "program A2 attest_report (attestor)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "attest_report",
+  "args": [
+   "2",
+   "de07efbc04e5e3144dff95cd3d34273d2c3bc7f9c209a7b9591ed669b0986eb0"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "expect": "success",
+  "sent_at": "2026-12-11T08:21:48.176800+00:00",
+  "tx": "0xe20c7cb7e5fdbbcc860c2492d07a46a1183ff62d1ce1a602b94ed0139f5da349",
+  "receipt_excerpt": "{\"hash\": \"0xe20c7cb7e5fdbbcc860c2492d07a46a1183ff62d1ce1a602b94ed0139f5da349\", \"from_address\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"attest_report\\\",\\\"args\\\":[2,\\\"de07efbc04e5e3144dff95cd3d34273d2c3bc7f9c209a7b9591ed669b0986eb0\\\"]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796980910, \"fee_accounting\": {\"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 377414400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 377414400008800, \"depositor\": \"0xFC9eD9C21195177759Ff1",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T08:21:58.757022+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "claim-1 consumed-receipt submit_claim (expect rejection: receipt consumed by Oct case 3)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "submit_claim",
+  "args": [
+   "2",
+   "0xdacd7b2f146f69dfe2c8f8296e63c7a0176ed5095efa66cd751bd6f4401cb809"
+  ],
+  "caller": "0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C",
+  "expect": "rejection",
+  "sent_at": "2026-12-11T08:21:59.587405+00:00",
+  "tx": "0x3b00c0eafca8e3723c60c0217319facd35fb9bf18500ba499e61b998c807f50f",
+  "receipt_excerpt": "{\"hash\": \"0x3b00c0eafca8e3723c60c0217319facd35fb9bf18500ba499e61b998c807f50f\", \"from_address\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"submit_claim\\\",\\\"args\\\":[2,\\\"0xdacd7b2f146f69dfe2c8f8296e63c7a0176ed5095efa66cd751bd6f4401cb809\\\"]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796980921, \"fee_accounting\": {\"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 377414400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 377414400008800, \"depositor\": \"0xdcf1F20650535aaDAA12",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T08:22:09.492036+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR"
+ },
+ {
+  "label": "claim-1 resolve on decided case (expect rejection)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "resolve_claim",
+  "args": [
+   "3"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "expect": "rejection",
+  "sent_at": "2026-12-11T08:22:10.469940+00:00",
+  "tx": "0xe5db59be0509d0039cdcfa135df66aa8e7451fca451d63500db5cd6897240e68",
+  "receipt_excerpt": "{\"hash\": \"0xe5db59be0509d0039cdcfa135df66aa8e7451fca451d63500db5cd6897240e68\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"resolve_claim\\\",\\\"args\\\":[3]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796980931, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 377414400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 377414400008800, \"depositor\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\"}], \"locked_prices\": {\"genPerTimeUnit\": 1, \"recei",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T08:22:20.282243+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR"
+ },
+ {
+  "label": "claim-2 nonexistent receipt submit_claim (claimant)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "submit_claim",
+  "args": [
+   "2",
+   "0xabababababababababababababababababababababababababababababababab"
+  ],
+  "caller": "0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C",
+  "expect": "success",
+  "sent_at": "2026-12-11T08:22:21.134930+00:00",
+  "tx": "0x8ffefec65df537be25dfe304701b9334508889fc3d820408ca16feb46b562857",
+  "receipt_excerpt": "{\"hash\": \"0x8ffefec65df537be25dfe304701b9334508889fc3d820408ca16feb46b562857\", \"from_address\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"submit_claim\\\",\\\"args\\\":[2,\\\"0xabababababababababababababababababababababababababababababababab\\\"]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796980942, \"fee_accounting\": {\"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 377414400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 377414400008800, \"depositor\": \"0xdcf1F20650535aaDAA12",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T08:22:30.715225+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "claim-2 nonexistent receipt resolve_claim",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "resolve_claim",
+  "args": [
+   "4"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "expect": "success",
+  "sent_at": "2026-12-11T08:22:31.524176+00:00",
+  "tx": "0x7976ef91282e42ec592b9db353a606ce55c4bb07f7e3b55c98fc8fcfce9760d0",
+  "receipt_excerpt": "{\"hash\": \"0x7976ef91282e42ec592b9db353a606ce55c4bb07f7e3b55c98fc8fcfce9760d0\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"resolve_claim\\\",\\\"args\\\":[4]}\"}, \"fee_value\": 379622400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796980954, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 379622400010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 379622400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94905600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 379622400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 379622400008800, \"depositor\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\"}], \"locked_prices\": {\"genPerTimeUnit\": 1, \"recei",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T08:22:42.618280+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "claim-2 nonexistent receipt case outcome",
+  "case_id": 4,
+  "status": "SUBMITTED",
+  "outcome": "UNVERIFIABLE",
+  "reason": "One or more pinned evidence sources could not be independently verified.",
+  "recorded_at": "2026-12-11T08:22:43.368058+00:00"
+ },
+ {
+  "label": "claim-1b fresh wrong-sender receipt submit_claim (expect rejection: provisional claim 4 still active)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "submit_claim",
+  "args": [
+   "2",
+   "0x532295b3fdcb0aea186bc4953e6bdc02c426f0ae558a6acbddc1d8ac75027bab"
+  ],
+  "caller": "0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C",
+  "expect": "rejection",
+  "sent_at": "2026-12-11T08:25:19.868020+00:00",
+  "tx": "0x2fcc7653eba2740aaff527a3a23cdd95f72ed16ff5fd7dbe6ffefc1c105985ef",
+  "receipt_excerpt": "{\"hash\": \"0x2fcc7653eba2740aaff527a3a23cdd95f72ed16ff5fd7dbe6ffefc1c105985ef\", \"from_address\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"submit_claim\\\",\\\"args\\\":[2,\\\"0x532295b3fdcb0aea186bc4953e6bdc02c426f0ae558a6acbddc1d8ac75027bab\\\"]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796981122, \"fee_accounting\": {\"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 377414400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 377414400008800, \"depositor\": \"0xdcf1F20650535aaDAA12",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T08:25:30.277945+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR"
+ },
+ {
+  "label": "claim-2 expire_pending_claim after TTL",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "expire_pending_claim",
+  "args": [
+   "4"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "expect": "success",
+  "sent_at": "2026-12-11T08:52:39.971489+00:00",
+  "tx": "0x39f770e6d2f998cf0d3dae39ce933a173202d3c7d06885385708af0d7e7a4592",
+  "receipt_excerpt": "{\"hash\": \"0x39f770e6d2f998cf0d3dae39ce933a173202d3c7d06885385708af0d7e7a4592\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"expire_pending_claim\\\",\\\"args\\\":[4]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796982762, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 377414400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 377414400008800, \"depositor\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\"}], \"locked_prices\": {\"genPerTimeUnit\": 1,",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T08:52:51.582936+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "program B create_program (issuer)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "create_program",
+  "args": [
+   "Sepolia synthetic deposit drill, December 2026 beta B",
+   "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+   "1796980673",
+   "1796981273",
+   "1797002873",
+   "https://raw.githubusercontent.com/bearbaba/COVERDICT/18da31c00200173b0cf1055f8f75ab1fdd373f55/eviden",
+   "a9d6967de61d6a258d243b2373c2402e614a0573bc44c01b288b2986fdbc6352",
+   "100",
+   "3",
+   "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "expect": "success",
+  "sent_at": "2026-12-11T08:52:53.544259+00:00",
+  "tx": "0x5ad0817a68c73ee743d185ddcf7204175a69e26329cedf7c9bf71536df13c18e",
+  "receipt_excerpt": "{\"hash\": \"0x5ad0817a68c73ee743d185ddcf7204175a69e26329cedf7c9bf71536df13c18e\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"create_program\\\",\\\"args\\\":[\\\"Sepolia synthetic deposit drill, December 2026 beta B\\\",\\\"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\\\",1796980673,1796981273,1797002873,\\\"https://raw.githubusercontent.com/bearbaba/COVERDICT/18da31c00200173b0cf1055f8f75ab1fdd373f55/evidence/beta_dec2026_a2_policy.txt\\\",\\\"a9d6967de61d6a258d243b2373c2402e614a0573bc44c01b288b2986fdbc6352\\\",100,3,\\\"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\\\"]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796982776, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T08:53:04.513238+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "program B attach_report (issuer)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "attach_report",
+  "args": [
+   "4",
+   "https://raw.githubusercontent.com/bearbaba/COVERDICT/18da31c00200173b0cf1055f8f75ab1fdd373f55/eviden",
+   "de07efbc04e5e3144dff95cd3d34273d2c3bc7f9c209a7b9591ed669b0986eb0"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "expect": "success",
+  "sent_at": "2026-12-11T09:28:13.560426+00:00",
+  "tx": "0xd60628bbf679b09d912574ff6defdab61ffcc5b218af4455bfb7011610c8971a",
+  "receipt_excerpt": "{\"hash\": \"0xd60628bbf679b09d912574ff6defdab61ffcc5b218af4455bfb7011610c8971a\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"attach_report\\\",\\\"args\\\":[4,\\\"https://raw.githubusercontent.com/bearbaba/COVERDICT/18da31c00200173b0cf1055f8f75ab1fdd373f55/evidence/beta_dec2026_a2_report.txt\\\",\\\"de07efbc04e5e3144dff95cd3d34273d2c3bc7f9c209a7b9591ed669b0986eb0\\\"]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796984896, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contrib",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T09:28:23.985426+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "program B attest_report (attestor)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "attest_report",
+  "args": [
+   "4",
+   "de07efbc04e5e3144dff95cd3d34273d2c3bc7f9c209a7b9591ed669b0986eb0"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "expect": "success",
+  "sent_at": "2026-12-11T09:28:23.992296+00:00",
+  "tx": "0xeb9e26b6677cac1d4c5ccafd862c95617f06a59340d1293d03271e7df8bade9d",
+  "receipt_excerpt": "{\"hash\": \"0xeb9e26b6677cac1d4c5ccafd862c95617f06a59340d1293d03271e7df8bade9d\", \"from_address\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"attest_report\\\",\\\"args\\\":[4,\\\"de07efbc04e5e3144dff95cd3d34273d2c3bc7f9c209a7b9591ed669b0986eb0\\\"]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796984906, \"fee_accounting\": {\"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0xFC9eD9C21195177759Ff17cf8B89E16C8599401b\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 377414400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 377414400008800, \"depositor\": \"0xFC9eD9C21195177759Ff1",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T09:28:34.005405+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "claim-3 consumed-receipt replay submit_claim (claimant)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "submit_claim",
+  "args": [
+   "4",
+   "0xdacd7b2f146f69dfe2c8f8296e63c7a0176ed5095efa66cd751bd6f4401cb809"
+  ],
+  "caller": "0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C",
+  "expect": "rejection",
+  "sent_at": "2026-12-11T09:28:34.792159+00:00",
+  "tx": "0x9165d3af9dc7f221510c45fb6527e41dbacb2375cb20bc15e7fc9d106dca7a23",
+  "receipt_excerpt": "{\"hash\": \"0x9165d3af9dc7f221510c45fb6527e41dbacb2375cb20bc15e7fc9d106dca7a23\", \"from_address\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"submit_claim\\\",\\\"args\\\":[4,\\\"0xdacd7b2f146f69dfe2c8f8296e63c7a0176ed5095efa66cd751bd6f4401cb809\\\"]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796984916, \"fee_accounting\": {\"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 377414400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 377414400008800, \"depositor\": \"0xdcf1F20650535aaDAA12",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T09:28:44.288148+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR"
+ },
+ {
+  "label": "claim-4 cross-program replay of claim-1b receipt submit_claim (claimant)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "submit_claim",
+  "args": [
+   "4",
+   "0x532295b3fdcb0aea186bc4953e6bdc02c426f0ae558a6acbddc1d8ac75027bab"
+  ],
+  "caller": "0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C",
+  "expect": "success",
+  "sent_at": "2026-12-11T09:28:46.023786+00:00",
+  "tx": "0x43a462f73a549d1a04c51a4e4b9770a9b7f1e24fb226f8596821ce9422d8dcfc",
+  "receipt_excerpt": "{\"hash\": \"0x43a462f73a549d1a04c51a4e4b9770a9b7f1e24fb226f8596821ce9422d8dcfc\", \"from_address\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"submit_claim\\\",\\\"args\\\":[4,\\\"0x532295b3fdcb0aea186bc4953e6bdc02c426f0ae558a6acbddc1d8ac75027bab\\\"]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796984928, \"fee_accounting\": {\"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 377414400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 377414400008800, \"depositor\": \"0xdcf1F20650535aaDAA12",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T09:29:01.803605+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "claim-4 cross-program replay of claim-1b receipt resolve_claim",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "resolve_claim",
+  "args": [
+   "5"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "expect": "success",
+  "sent_at": "2026-12-11T09:29:02.565551+00:00",
+  "tx": "0xa596c3706d0068c39e56cb057ff4aa649bc304d484f22b471906ab767362cd02",
+  "receipt_excerpt": "{\"hash\": \"0xa596c3706d0068c39e56cb057ff4aa649bc304d484f22b471906ab767362cd02\", \"from_address\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"resolve_claim\\\",\\\"args\\\":[5]}\"}, \"fee_value\": 381273600010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796984945, \"fee_accounting\": {\"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 381273600010352, \"sender\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\", \"messageFees\": 0, \"primaryAmount\": 381273600010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 95318400000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 381273600010352, \"message\": 0, \"overlay\": 1552, \"primary\": 381273600008800, \"depositor\": \"0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0\"}], \"locked_prices\": {\"genPerTimeUnit\": 1, \"recei",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T09:29:13.624831+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "claim-4 cross-program replay of claim-1b receipt case outcome",
+  "case_id": 5,
+  "status": "DENIED",
+  "outcome": "INELIGIBLE",
+  "reason": "Receipt does not match wallet, destination, time window, successful status or native ETH value.",
+  "recorded_at": "2026-12-11T09:29:14.287001+00:00"
+ },
+ {
+  "label": "claim-1c fresh wrong-sender receipt (retry after case 4 expiry) submit_claim (claimant)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "submit_claim",
+  "args": [
+   "2",
+   "0x532295b3fdcb0aea186bc4953e6bdc02c426f0ae558a6acbddc1d8ac75027bab"
+  ],
+  "caller": "0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C",
+  "expect": "success",
+  "sent_at": "2026-12-11T09:30:47.102892+00:00",
+  "tx": "0xeb47a51a1f2b50f70c42f016c1a338251c704010785bc331366deda99a226c1c",
+  "receipt_excerpt": "{\"hash\": \"0xeb47a51a1f2b50f70c42f016c1a338251c704010785bc331366deda99a226c1c\", \"from_address\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"to_address\": \"0x65F96FB47380996Aa672b1eC1de8DF95451eC150\", \"data\": {\"calldata\": {\"readable\": \"{\\\"\\\":\\\"submit_claim\\\",\\\"args\\\":[2,\\\"0x532295b3fdcb0aea186bc4953e6bdc02c426f0ae558a6acbddc1d8ac75027bab\\\"]}\"}, \"fee_value\": 377414400010352, \"salt_nonce\": 0, \"user_value\": 0, \"valid_until\": 1796985050, \"fee_accounting\": {\"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"source\": \"submission\", \"status\": \"active\", \"top_ups\": [{\"amount\": 377414400010352, \"sender\": \"0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C\", \"messageFees\": 0, \"primaryAmount\": 377414400010352, \"feesDistribution\": {\"rotations\": [3], \"appealRounds\": 0, \"totalMessageFees\": 0, \"executionConsumed\": 0, \"receiptFeeMaxGasPrice\": 300000000, \"storageFeeMaxGasPrice\": 300000000, \"maxPriceGenPerTimeUnit\": 2, \"executionBudgetPerRound\": 94353600000000, \"leaderTimeunitsAllocation\": 100, \"validatorTimeunitsAllocation\": 200}}], \"version\": 2, \"user_value\": 0, \"contributions\": [{\"amount\": 377414400010352, \"message\": 0, \"overlay\": 1552, \"primary\": 377414400008800, \"depositor\": \"0xdcf1F20650535aaDAA12",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-11T09:30:58.867312+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS"
+ },
+ {
+  "label": "claim-1c fresh wrong-sender receipt case outcome",
+  "case_id": 6,
+  "status": "DENIED",
+  "outcome": "INELIGIBLE",
+  "reason": "Receipt does not match wallet, destination, time window, successful status or native ETH value.",
+  "recorded_at": "2026-12-11T09:31:51.426414+00:00"
+ },
+ {
+  "label": "claim-1c fresh wrong-sender receipt resolve_claim",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "resolve_claim",
+  "args": [
+   "6"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "expect": "success",
+  "tx": "0x423fbd8a97d20346a9408ba1c4c7f26314ecd31f0eae6a1eca11156373fa3985",
+  "outcome": "finalized",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "recorded_at": "2026-12-11T09:41:06.471110+00:00",
+  "note": "resolve tx hash recovered from explorer contract tx list after service restart"
+ }
+]
