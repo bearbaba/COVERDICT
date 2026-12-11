@@ -19,11 +19,12 @@
   "expect": "success",
   "sent_at": "2026-12-11T07:21:35.742498+00:00",
   "tx": "0xd1c9ede04949678309a8c6118f7358c196f079dfe0722bc4038f830e87a54826",
-  "outcome": "error",
+  "outcome": "finalized",
   "error": "Transaction 0xd1c9ede04949678309a8c6118f7358c196f079dfe0722bc4038f830e87a54826 did not reach 'decided' after 60 attempts (polling every 5000ms for a total of 300.0s). Last observed lifecycle state: 'processing'. This may indicate the transaction is still processing, or the network is experiencing delays. Consider increasing 'retries' or 'interval' parameters.\nTransaction object simplified: {\n  \"hash\": \"0xd1c9ede04949678309a8c6118f7358c196f079dfe0722bc4038f830e87a54826\",\n  \"from_address\": \"0x5ca2",
   "recorded_at": "2026-12-11T07:27:12.797269+00:00",
   "explorer_status": "FINALIZED",
-  "execution_result": "SUCCESS"
+  "execution_result": "SUCCESS",
+  "note": "create finalized SUCCESS on explorer (program 2); original runner receipt-wait timed out"
  },
  {
   "label": "program A2 created (pending tx landed)",
