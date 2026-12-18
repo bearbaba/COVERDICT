@@ -346,5 +346,302 @@
   "execution_result": "SUCCESS",
   "recorded_at": "2026-12-11T09:41:06.471110+00:00",
   "note": "resolve tx hash recovered from explorer contract tx list after service restart"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "program C create_program (issuer, role-swapped)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "create_program",
+  "args": [
+   "Sepolia synthetic deposit drill, December 2026 beta C",
+   "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+   "1797563049",
+   "1797563649",
+   "1797585249",
+   "https://raw.githubusercontent.com/bearbaba/COVERDICT/ca04df27011a2d5e0db3481a641fe608be7ca76d/evidence/beta_dec2026_c_policy.txt",
+   "85bfd96d44629aaac5a99edf984cad70460a5900fc0d126d931e8578e8957bc1",
+   "100",
+   "3",
+   "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T02:39:32.055760+00:00",
+  "tx": "0xc3a953f63540aadc03cba753149deca662b9b3bd3358ac50e2916744f9402592",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T02:39:43.727413+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "program C created",
+  "recorded_at": "2026-12-18T02:39:44.769636+00:00",
+  "program_id": 5,
+  "issuer": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "attestor": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "recipient": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "start": 1797563049,
+  "end": 1797563649,
+  "deadline": 1797585249
+ },
+ {
+  "project": "COVERDICT",
+  "label": "program C attach_report (issuer)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "attach_report",
+  "args": [
+   "5",
+   "https://raw.githubusercontent.com/bearbaba/COVERDICT/ca04df27011a2d5e0db3481a641fe608be7ca76d/evidence/beta_dec2026_c_report.txt",
+   "404850285703b7254c84d68e63bdd7829da285eb5f0ad58d18d4d4b0f5d3d030"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T03:14:29.861691+00:00",
+  "tx": "0x7d4106cf0043c45f54418b2d534a98596010da9940d611c2e0b2d56bcc721216",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T03:14:42.226062+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "program C attest wrong digest (expect rejection)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "attest_report",
+  "args": [
+   "5",
+   "0000000000000000000000000000000000000000000000000000000000000000"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "rejection",
+  "sent_at": "2026-12-18T03:14:42.229958+00:00",
+  "tx": "0x4c596df86779c895d038efebdac7309bd86d033c2b0117b43804552b8c31b658",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T03:14:53.719760+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR",
+  "tx_execution_result_name": "FINISHED_WITH_ERROR",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "program C attest_report (attestor)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "attest_report",
+  "args": [
+   "5",
+   "404850285703b7254c84d68e63bdd7829da285eb5f0ad58d18d4d4b0f5d3d030"
+  ],
+  "caller": "0x5ca25dEE4373049BC99767Ea64644FC97a2b9CF0",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T03:14:53.722326+00:00",
+  "tx": "0x680c4a418084db5013099db6242046bb126dc66ebf2fc67e1f3f92c3ec374529",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T03:15:06.403443+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "program C issuer self-claim (expect rejection)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "submit_claim",
+  "args": [
+   "5",
+   "0x532295b3fdcb0aea186bc4953e6bdc02c426f0ae558a6acbddc1d8ac75027bab"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "rejection",
+  "sent_at": "2026-12-18T03:15:07.475127+00:00",
+  "tx": "0x540f6af7d16310ce56845df97a3a5f018398a88d020e0ace357b4e3fa2739d78",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T03:15:18.697749+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR",
+  "tx_execution_result_name": "FINISHED_WITH_ERROR",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "claim-C1 consumed-receipt replay submit_claim (claimant)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "submit_claim",
+  "args": [
+   "5",
+   "0xdacd7b2f146f69dfe2c8f8296e63c7a0176ed5095efa66cd751bd6f4401cb809"
+  ],
+  "caller": "0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C",
+  "value_wei": 0,
+  "expect": "rejection",
+  "sent_at": "2026-12-18T03:15:19.671093+00:00",
+  "tx": "0xb4c8f7edc0cc78ab621d5157a1b89badcd16c53041bf91f72f4dd2d2793fb3a4",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T03:15:31.229590+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR",
+  "tx_execution_result_name": "FINISHED_WITH_ERROR",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "claim-C2 wrong-sender/wrong-recipient receipt submit_claim (claimant)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "submit_claim",
+  "args": [
+   "5",
+   "0x532295b3fdcb0aea186bc4953e6bdc02c426f0ae558a6acbddc1d8ac75027bab"
+  ],
+  "caller": "0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T03:15:33.411539+00:00",
+  "tx": "0x7751dee6ccb656fb4816b903c3bf705e111c8685421986700ba8a99d83a1d7c8",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T03:15:45.570834+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "claim-C2 wrong-sender/wrong-recipient receipt resolve_claim (issuer)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "resolve_claim",
+  "args": [
+   "7"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T03:15:46.535655+00:00",
+  "tx": "0x828befeaccbd8e124712ec11cb235bf7f198f2910ab76ddc4d2c0019bfb5592c",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T03:16:00.109532+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "claim-C2 wrong-sender/wrong-recipient receipt case outcome",
+  "recorded_at": "2026-12-18T03:16:01.237150+00:00",
+  "case_id": 7,
+  "program_id": 5,
+  "status": "DENIED",
+  "outcome": "INELIGIBLE",
+  "reason": "Receipt does not match wallet, destination, time window, successful status or native ETH value."
+ },
+ {
+  "project": "COVERDICT",
+  "label": "claim-C3 nonexistent receipt submit_claim (claimant)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "submit_claim",
+  "args": [
+   "5",
+   "0xcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd"
+  ],
+  "caller": "0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T03:16:02.098037+00:00",
+  "tx": "0x76f4bdd1823d4158c36e3029e5fabe890a38b85ec386705a0b9c4e9d2eeb43ca",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T03:16:14.284384+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "claim-C3 nonexistent receipt resolve_claim (issuer)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "resolve_claim",
+  "args": [
+   "8"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T03:16:15.299568+00:00",
+  "tx": "0x505f19e098df2ce9e9d4a409c0fd87316c5cb2070453b9d4c15d1debc9e97df5",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T03:16:28.419539+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "claim-C3 nonexistent receipt case outcome",
+  "recorded_at": "2026-12-18T03:16:29.455876+00:00",
+  "case_id": 8,
+  "program_id": 5,
+  "status": "SUBMITTED",
+  "outcome": "UNVERIFIABLE",
+  "reason": "One or more pinned evidence sources could not be independently verified."
+ },
+ {
+  "project": "COVERDICT",
+  "label": "claim-C3 cancel unverifiable (claimant)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "cancel_unverifiable_claim",
+  "args": [
+   "8"
+  ],
+  "caller": "0xdcf1F20650535aaDAA12b14e07DfBF1e62E7bA2C",
+  "value_wei": 0,
+  "expect": "success",
+  "sent_at": "2026-12-18T03:16:29.459030+00:00",
+  "tx": "0x611343ef5e9b16199330dc91755ba8cdf99a38a28f6b6f12fc47e21b32280f0d",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T03:16:41.708136+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "SUCCESS",
+  "tx_execution_result_name": "FINISHED_WITH_RETURN",
+  "consensus_result": "MAJORITY_AGREE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "claim-C3 after cancel",
+  "recorded_at": "2026-12-18T03:16:42.730960+00:00",
+  "case_id": 8,
+  "status": "CANCELLED_UNVERIFIABLE",
+  "outcome": "UNVERIFIABLE"
+ },
+ {
+  "project": "COVERDICT",
+  "label": "claim-C3 resolve cancelled case (expect rejection)",
+  "contract": "0x65F96FB47380996Aa672b1eC1de8DF95451eC150",
+  "function": "resolve_claim",
+  "args": [
+   "8"
+  ],
+  "caller": "0xFC9eD9C21195177759Ff17cf8B89E16C8599401b",
+  "value_wei": 0,
+  "expect": "rejection",
+  "sent_at": "2026-12-18T03:16:42.734822+00:00",
+  "tx": "0xa0f8496c6ffbcfe54e9f2afefd794206df9465bddad06dc8e2b4e88a57904a11",
+  "outcome": "finalized",
+  "recorded_at": "2026-12-18T03:16:55.017453+00:00",
+  "explorer_status": "FINALIZED",
+  "execution_result": "ERROR",
+  "tx_execution_result_name": "FINISHED_WITH_ERROR",
+  "consensus_result": "MAJORITY_AGREE"
  }
 ]
